@@ -1,0 +1,6 @@
+# Generated scan reports
+reports/
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
